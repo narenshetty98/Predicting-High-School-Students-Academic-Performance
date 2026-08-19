@@ -1,0 +1,190 @@
+                                                The UNIVARIATE Procedure
+                                                     Variable:  G1
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                       11.000000    Sum Observations          165.000000
+Std Deviation               2.390457    Variance                    5.714286
+Skewness                   -0.362016    Kurtosis                   -0.026923
+Uncorrected SS           1895.000000    Corrected SS               80.000000
+Coeff Variation            21.731429    Std Error Mean              0.617213
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      11.000000  Std Deviation  2.390457
+Median    11.000000  Variance       5.714286
+Mode      12.000000  Range          9.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       6.000000
+1%           6.000000
+5%           6.000000
+10%          8.000000
+25% Q1       9.000000
+50% Median  11.000000
+75% Q3      13.000000
+90%         14.000000
+95%         15.000000
+99%         15.000000
+100% Max    15.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+ 6.000000        12  12.000000        10
+ 8.000000        13  13.000000         7
+ 9.000000         2  13.000000         8
+ 9.000000        14  14.000000         4
+10.000000        11  15.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.82204    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  G2
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                       11.400000    Sum Observations          171.000000
+Std Deviation               2.557901    Variance                    6.542857
+Skewness                   -0.811964    Kurtosis                    2.035980
+Uncorrected SS           2041.000000    Corrected SS               91.600000
+Coeff Variation            22.437727    Std Error Mean              0.660447
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      11.400000  Std Deviation   2.557901
+Median    12.000000  Variance        6.542857
+Mode      11.000000  Range          11.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       5.000000
+1%           5.000000
+5%           5.000000
+10%          9.000000
+25% Q1      10.000000
+50% Median  12.000000
+75% Q3      13.000000
+90%         14.000000
+95%         16.000000
+99%         16.000000
+100% Max    16.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+ 5.000000        12  13.000000         3
+ 9.000000        13  13.000000         5
+ 9.000000        14  13.000000        10
+10.000000        11  14.000000         4
+11.000000         1  16.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.26103    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  G3
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                       11.600000    Sum Observations          174.000000
+Std Deviation               2.197401    Variance                    4.828571
+Skewness                   -1.040249    Kurtosis                    1.973630
+Uncorrected SS           2086.000000    Corrected SS               67.600000
+Coeff Variation            18.943113    Std Error Mean              0.567367
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      11.600000  Std Deviation  2.197401
+Median    12.000000  Variance       4.828571
+Mode      11.000000  Range          9.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 4.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       6.000000
+1%           6.000000
+5%           6.000000
+10%          9.000000
+25% Q1      11.000000
+50% Median  12.000000
+75% Q3      13.000000
+90%         14.000000
+95%         15.000000
+99%         15.000000
+100% Max    15.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+ 6.000000        12  13.000000         6
+ 9.000000        14  13.000000         7
+10.000000        13  13.000000         8
+11.000000         1  14.000000         4
+11.000000         2  15.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  20.44534    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+  Obs  school  sex  age  address  famsize  Pstatus  Medu  Fedu      Mjob      Fjob      reason  guardian  traveltime  studytime  failures  schoolsup  famsup  paid  activities  nursery  higher  internet  romantic  famrel  freetime  goout  Dalc  Walc  health  absences  G1  G2  G3
+-----  ------  ---  ---  -------  -------  -------  ----  ----  --------  --------  ----------  --------  ----------  ---------  --------  ---------  ------  ----  ----------  -------  ------  --------  --------  ------  --------  -----  ----  ----  ------  --------  --  --  --
+    1  GP      F     18  U        GT3      A           4     4  at_home   teacher   course      mother             2          2         0  yes        no      no    no          yes      yes     no        no             4         3      4     1     1       3         4  11  11  11
+    2  GP      F     17  U        GT3      T           1     1  at_home   other     course      father             1          2         0  no         yes     no    no          no       yes     yes       no             5         3      3     1     1       3         2   9  11  11
+    3  GP      F     15  U        LE3      T           1     1  at_home   other     other       mother             1          2         3  yes        no      no    no          yes      yes     yes       no             4         3      2     2     3       3         6  12  13  12
+    4  GP      F     15  U        GT3      T           4     2  health    services  home        mother             1          3         0  no         yes     yes   yes         yes      yes     yes       yes            3         2      2     1     1       5         0  14  14  14
+    5  GP      F     16  U        GT3      T           3     3  other     other     home        father             1          2         0  no         yes     yes   no          yes      yes     no        no             4         3      2     1     2       5         0  11  13  13
+    6  GP      M     16  U        LE3      T           4     3  services  other     reputation  mother             1          2         0  no         yes     yes   yes         yes      yes     yes       no             5         4      2     1     2       5         6  12  12  13
+    7  GP      M     16  U        LE3      T           2     2  other     other     home        mother             1          2         0  no         no      no    no          yes      yes     yes       no             4         4      4     1     1       3         0  13  12  13
+    8  GP      F     17  U        GT3      A           4     4  other     teacher   home        mother             2          2         0  yes        yes     no    no          yes      yes     no        no             4         1      3     1     4       1        12  13  12  13
+    9  GP      M     15  U        LE3      A           3     2  services  other     home        mother             1          2         0  no         yes     no    no          yes      yes     yes       no             4         2      3     1     3       2         0  15  16  15
+   10  GP      M     15  U        GT3      T           3     4  other     other     home        mother             1          2         0  no         yes     yes   no          yes      yes     yes       no             5         5      2     1     1       5         0  12  13  12
+
+... 5 more observations (showing 10 of 15)
+

@@ -1,0 +1,52 @@
+                         The TTEST Procedure                          
+                            Variable:  G3                             
+
+school             N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+GP                10   12.7000    1.2517    0.3958   11.0000   15.0000
+MS                 5    9.4000    2.0736    0.9274    6.0000   11.0000
+Diff (1-2)              3.3000                                        
+
+school      Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+GP                11.8046   12.7000        13.5954            0.8609    1.2517            2.2851
+MS                 6.8252    9.4000        11.9748            1.2424    2.0736            5.9587
+Diff (1-2)         1.4639    3.3000         5.1361            1.1249    1.5517            2.4998
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            13      3.88    0.0019
+Satterthwaite  Unequal         5.5      3.27    0.0192
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      2.74    0.1920
+
+                         The TTEST Procedure                          
+                            Variable:  G3                             
+
+sex                N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+F                  9   11.3333    2.2913    0.7638    6.0000   14.0000
+M                  6   12.0000    2.1909    0.8944    9.0000   15.0000
+Diff (1-2)             -0.6667                                        
+
+sex         Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+F                  9.5721   11.3333        13.0946            1.5477    2.2913            4.3896
+M                  9.7008   12.0000        14.2992            1.3676    2.1909            5.3734
+Diff (1-2)        -3.2322   -0.6667         1.8989            1.6335    2.2532            3.6300
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            13     -0.56    0.5841
+Satterthwaite  Unequal        11.2     -0.57    0.5820
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.09    0.9654
+

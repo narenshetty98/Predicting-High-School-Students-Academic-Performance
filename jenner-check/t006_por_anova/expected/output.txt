@@ -1,0 +1,53 @@
+
+           The ANOVA Procedure            
+         Class Level Information          
+
+Class       Levels  Values                
+--------  --------  ----------------------
+Fjob             3  other services teacher
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+Dependent Variable: G3
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+Fjob                     2          0.8727          0.4364       0.08     0.9250
+Error                   12         66.7273          5.5606          .          .
+Corrected Total         14         67.6000                          .          .
+
+R-Square: 0.0129  Root MSE: 2.3581  Mean: 11.6000
+
+
+Tukey's Studentized Range (HSD) Test for G3
+
+Alpha                            0.05
+Error Degrees of Freedom         12
+Error Mean Square                5.560606
+
+Level of          -----------Fjob----------
+Fjob                  N         Mean      Std Dev
+
+other                11      11.4545       2.3817
+services              2      12.0000       2.8284
+teacher               2      12.0000       1.4142
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err         Lower CL         Upper CL  Significant
+--------------------------------------------------------------------------------------------
+services - teacher         0.0000       2.3581          -6.2911           6.2911             
+other - services          -0.5455       1.8127          -5.3814           4.2905             
+other - teacher           -0.5455       1.8127          -5.3814           4.2905             
+
+
+Levene's Test for Homogeneity of G3 Variance
+ANOVA of Squared Deviations from Group Means
+
+Source               DF   Sum of Squares      Mean Square   F Value     Pr > F
+------------------------------------------------------------------------------
+Fjob                  2          29.7087          14.8543      0.22     0.8044
+Error                12         804.3696          67.0308         .          .
+
+
