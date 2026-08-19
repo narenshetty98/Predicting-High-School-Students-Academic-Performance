@@ -1,0 +1,129 @@
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+school    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+GP               10     66.67           10        66.67
+MS                5     33.33           15       100.00
+
+                                 Cumulative    Cumulative
+sex    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+F              9     60.00            9        60.00
+M              6     40.00           15       100.00
+
+                                     Cumulative    Cumulative
+address    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+R                  3     20.00            3        20.00
+U                 12     80.00           15       100.00
+
+                                     Cumulative    Cumulative
+Pstatus    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                  3     20.00            3        20.00
+T                 12     80.00           15       100.00
+
+                                      Cumulative    Cumulative
+internet    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+no                  7     46.67            7        46.67
+yes                 8     53.33           15       100.00
+
+                                      Cumulative    Cumulative
+romantic    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+no                 14     93.33           14        93.33
+yes                 1      6.67           15       100.00
+
+                                  Cumulative    Cumulative
+Dalc    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1              13     86.67           13        86.67
+2               2     13.33           15       100.00
+
+                                  Cumulative    Cumulative
+Walc    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1               6     40.00            6        40.00
+2               4     26.67           10        66.67
+3               4     26.67           14        93.33
+4               1      6.67           15       100.00
+
+                                    Cumulative    Cumulative
+health    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                 2     13.33            2        13.33
+2                 1      6.67            3        20.00
+3                 6     40.00            9        60.00
+4                 1      6.67           10        66.67
+5                 5     33.33           15       100.00
+
+                                      Cumulative    Cumulative
+failures    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  12     80.00           12        80.00
+1                   2     13.33           14        93.33
+3                   1      6.67           15       100.00
+
+                                        Cumulative    Cumulative
+reason        Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+course                4     26.67            4        26.67
+home                  7     46.67           11        73.33
+other                 3     20.00           14        93.33
+reputation            1      6.67           15       100.00
+
+                                  Cumulative    Cumulative
+Medu    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1               4     26.67            4        26.67
+2               2     13.33            6        40.00
+3               5     33.33           11        73.33
+4               4     26.67           15       100.00
+
+                                  Cumulative    Cumulative
+Fedu    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1               4     26.67            4        26.67
+2               6     40.00           10        66.67
+3               2     13.33           12        80.00
+4               3     20.00           15       100.00
+
+                                      Cumulative    Cumulative
+Mjob        Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+at_home             4     26.67            4        26.67
+health              1      6.67            5        33.33
+other               5     33.33           10        66.67
+services            5     33.33           15       100.00
+
+                                      Cumulative    Cumulative
+Fjob        Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+other              11     73.33           11        73.33
+services            2     13.33           13        86.67
+teacher             2     13.33           15       100.00
+
+                                      Cumulative    Cumulative
+absences    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                   5     33.33            5        33.33
+2                   2     13.33            7        46.67
+4                   4     26.67           11        73.33
+6                   2     13.33           13        86.67
+12                  1      6.67           14        93.33
+18                  1      6.67           15       100.00
+
+                                    Cumulative    Cumulative
+famrel    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+3                 3     20.00            3        20.00
+4                 8     53.33           11        73.33
+5                 4     26.67           15       100.00
+
+                                     Cumulative    Cumulative
+Pstatus    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                  3     20.00            3        20.00
+T                 12     80.00           15       100.00

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_por_freq",
+  "source_file": "STAT448_Team14_Progress_code (1) (2) (1).sas",
+  "source_blob_sha": "0e52a6c2d36808ca178adeb68c378f4219726b62",
+  "source_commit": "1a7f6d22d4446a66156380334ac174c6bc6246c0",
+  "notes": "Lines 64-69 of the original script. PROC FREQ over the categorical predictors (school, sex, address, etc.); data source swapped from infile to inline mock datalines."
+}
